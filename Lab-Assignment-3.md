@@ -7,3 +7,4 @@ Output:
 ![](https://github.com/SatyaHarish9/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/Lab%20Assignment%203/Documentation/screenshots/weatherappresult.PNG)
 
 2. D3.js visualization for the twitter data
+![](https://github.com/SatyaHarish9/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/Lab%20Assignment%203/Documentation/screenshots/d3jsresult.PNG)
